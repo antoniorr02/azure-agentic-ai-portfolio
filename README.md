@@ -24,7 +24,9 @@ azure-ai-agents-portfolio/
 ├── requirements.txt
 ├── docs/                      # diagrams, screenshots, design decisions
 ├── shared/                    # authentication, configuration, utilities
-├── 01-plan-and-manage/        # deployment, security, costs, responsible AI
+├── 01-plan-and-manage/
+│   ├── deployment/            # deployment and model execution
+│   └── responsible-ai/        # responsible AI work
 ├── 02-generative-ai-agents/
 │   ├── rag-basic/
 │   ├── function-calling-agent/
@@ -32,7 +34,6 @@ azure-ai-agents-portfolio/
 ├── 03-computer-vision/
 ├── 04-text-and-speech/
 ├── 05-information-extraction/ # hybrid search, OCR, indexing
-├── infra/                     # Bicep or Terraform
 ├── tests/
 └── .github/workflows/         # linting, tests, CI/CD
 ```
